@@ -1,16 +1,16 @@
-# AI 讀書卡片產生器（老師參考版）
+# AI 讀書卡片產生器
 
 貼上一段課堂筆記、選擇難度，系統請 Groq 產生 3 張「問題／答案」複習卡片。
 
 ## 執行
 
-1. `pip install -r requirements.txt`
+1. `py -m pip install -r requirements.txt`
 2. 複製 `.env.example` 成 `.env`，填入自己的 Groq key
-3. `python app.py`（沒有 key：`python app.py --fake`）
+3. `py app.py`（沒有 key：`py app.py --fake`）
 
 ## 測試
 
-`python -m pytest -q`（不需要 key）
+`py -m pytest -q`（不需要 key）
 
 ## 分層
 
@@ -25,6 +25,7 @@
 
 | 成員編號 | 姓名 | 學號 | GitHub 帳號 |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 0A（組長） | 黃建鴻 | 411312197 | Josh0814 |
+| 0B | 蕭安均 | 411312333 | Anjun1210 |
+| 0C | 賴期騰 | 411312171 | 0213Evan |
+| 0D | 朱晉呈 | 411322435 | JinC1102 |
